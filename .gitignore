@@ -1,0 +1,17 @@
+# Claude Code / configuraciones locales del asistente
+.claude/
+CLAUDE.local.md
+
+# Variables de entorno y secretos
+.env
+.env.*
+*.local
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
